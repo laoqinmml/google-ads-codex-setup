@@ -1,0 +1,7 @@
+interface:
+  display_name: "连接 Google Ads"
+  short_description: "在 Windows 上配置本机 Codex 与 Google Ads MCP"
+  default_prompt: "使用 $google-ads-codex-setup 指导我在 Windows 上连接本机 Codex 和 Google Ads。"
+
+policy:
+  allow_implicit_invocation: true
